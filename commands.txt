@@ -1,0 +1,11 @@
+npm install
+npx hardhat compile
+npx hardhat test
+Terminal 1: npx hardhat node
+Terminal 2: npx hardhat ignition deploy ignition/modules/Marketplace.js --network localhost
+node scripts/export-to-python.js 
+cd python 
+python -m venv .venv 
+activate 
+pip install -r requirements.txt 
+python app.py

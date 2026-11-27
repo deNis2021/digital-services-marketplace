@@ -1,0 +1,24 @@
+# Run from the project's "python" folder
+
+# Create the virtual environment
+python -m venv .venv
+
+# Activate it
+#   Windows (PowerShell):  .venv\Scripts\Activate.ps1
+#   Windows (cmd):         .venv\Scripts\activate.bat
+#   Linux / macOS:         source .venv/bin/activate
+
+# Install libraries for working with the blockchain and contracts
+pip install web3
+
+# Save the environment's libraries
+pip freeze > requirements.txt
+
+# Re-create the environment elsewhere
+pip install -r requirements.txt
+
+# Run the GUI (Hardhat node must be running and contracts deployed)
+python app.py
+
+# (Linux only, if tkinter is missing)
+# sudo apt install python3-tk
